@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="306" viewBox="0 0 840 306" role="img">
+<title>To rom deler ett uteanlegg</title><desc>Stue: 3,0 kW i eksempelet. Utedel: 4,4 kW samlet behov. Kontor: 1,4 kW i eksempelet</desc>
+<style>text{font:600 20px sans-serif;fill:#193d35}.heading{font:700 26px sans-serif}</style>
+<rect width="840" height="306" rx="18" fill="#f2f5ed"/><text class="heading" x="24" y="44">To rom deler ett uteanlegg</text>
+<rect x="35" y="85" width="291" height="170" rx="12" fill="#f5e4ca" stroke="#295443" stroke-width="2"/>
+<rect x="514" y="85" width="291" height="170" rx="12" fill="#e7ead6" stroke="#295443" stroke-width="2"/>
+<rect x="82" y="173" width="95" height="45" rx="6" fill="#fffaf3" stroke="#295443" stroke-width="2"/>
+<rect x="662" y="173" width="95" height="45" rx="6" fill="#fffaf3" stroke="#295443" stroke-width="2"/>
+<rect x="363" y="163" width="114" height="68" rx="8" fill="#d2e9e6" stroke="#295443" stroke-width="2"/>
+<circle cx="415" cy="197" r="20" fill="none" stroke="#295443" stroke-width="2"/>
+<path d="M415 178v38m-19-19h38" stroke="#295443" stroke-width="2"/>
+<path d="M363 197H178m300 0h183" stroke="#499086" stroke-width="4" stroke-dasharray="8 4"/>
+<text x="87" y="121">Stue: 3,0 kW</text><text x="549" y="121">Kontor: 1,4 kW</text>
+<text x="369" y="150">Én utedel</text><text x="222" y="282">4,4 kW samlet rombehov i regneeksempelet</text></svg>

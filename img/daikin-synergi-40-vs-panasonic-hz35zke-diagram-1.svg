@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="306" viewBox="0 0 840 306" role="img">
+<title>Luft fra kortveggen gir en mulig sirkulasjonsvei</title><desc>Innedel: Blås langs rommet. Sofa: Unngå direkte trekk. Spiseplass: Mål temperaturen her</desc>
+<style>text{font:600 20px sans-serif;fill:#193d35}.heading{font:700 26px sans-serif}</style>
+<rect width="840" height="306" rx="18" fill="#f2f5ed"/><text class="heading" x="24" y="44">Luft fra kortveggen gir en mulig sirkulasjonsvei</text>
+<rect x="54" y="74" width="732" height="193" rx="10" fill="#fffaf0" stroke="#295443" stroke-width="3"/>
+<rect x="80" y="131" width="29" height="68" rx="7" fill="#d2e9e6" stroke="#295443" stroke-width="2"/>
+<path d="M126 163h546m-20-10 20 10-20 10M657 219H145m20-10-20 10 20 10" fill="none" stroke="#499086" stroke-width="4"/>
+<rect x="251" y="92" width="171" height="48" rx="12" fill="#e8dac2" stroke="#705f43"/>
+<rect x="604" y="181" width="106" height="39" rx="11" fill="#e8dac2" stroke="#705f43"/>
+<path d="M752 89v161" stroke="#73a9c9" stroke-width="7" stroke-dasharray="24 8"/>
+<circle cx="722" cy="154" r="10" fill="#b95430"/><circle cx="469" cy="138" r="10" fill="#b95430"/>
+<text x="125" y="112">Innedel</text><text x="307" y="121">Sofa</text>
+<text x="610" y="206">Spisebord</text><text x="194" y="191">Luft langs rommet</text>
+<text x="551" y="104">Mål i den kalde enden</text><text x="405" y="244">Mulig returluft</text></svg>
