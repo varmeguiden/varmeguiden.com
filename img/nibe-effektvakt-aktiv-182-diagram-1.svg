@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 330" role="img" aria-labelledby="heading info">
+<title id="heading">Hva effektvakten vurderer</title><desc id="info">Hva effektvakten vurderer. Husets last: Flere apparater går. Styring: Leser tilgjengelig kapasitet. Tilskudd: Et elektrisk trinn kan holdes igjen</desc>
+<rect width="840" height="330" rx="18" fill="#edf5ef"/>
+<rect width="792" height="56" x="24" y="20" rx="12" fill="#203d32"/><text x="45" y="56" font-size="24" fill="#fff" font-family="system-ui,sans-serif" font-weight="700">Hva effektvakten vurderer</text>
+<rect width="250" height="166" x="26" y="98" fill="#dceefa" rx="15" stroke="#15516a" stroke-opacity=".27"/>
+<circle cx="50" cy="125" r="13" fill="#15516a"/><text x="50" y="130" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="15">1</text>
+<text x="70" y="131" font-family="system-ui,sans-serif" font-weight="700" font-size="18" fill="#15516a">Husets last</text>
+<text x="41" y="168" font-family="system-ui,sans-serif" font-size="17" fill="#243d34">Flere apparater går</text>
+<path d="M278 199h11m-4-4 4 4-4 4" stroke="#516c60" stroke-width="2" fill="none"/>
+<rect width="250" height="166" x="294" y="98" fill="#fff0d6" rx="15" stroke="#735211" stroke-opacity=".27"/>
+<circle cx="318" cy="125" r="13" fill="#735211"/><text x="318" y="130" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="15">2</text>
+<text x="338" y="131" font-family="system-ui,sans-serif" font-weight="700" font-size="18" fill="#735211">Styring</text>
+<text x="309" y="168" font-family="system-ui,sans-serif" font-size="17" fill="#243d34">Leser tilgjengelig</text><text x="309" y="191" font-family="system-ui,sans-serif" font-size="17" fill="#243d34">kapasitet</text>
+<path d="M546 199h11m-4-4 4 4-4 4" stroke="#516c60" stroke-width="2" fill="none"/>
+<rect width="250" height="166" x="562" y="98" fill="#d6f1e2" rx="15" stroke="#125541" stroke-opacity=".27"/>
+<circle cx="586" cy="125" r="13" fill="#125541"/><text x="586" y="130" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="15">3</text>
+<text x="606" y="131" font-family="system-ui,sans-serif" font-weight="700" font-size="18" fill="#125541">Tilskudd</text>
+<text x="577" y="168" font-family="system-ui,sans-serif" font-size="17" fill="#243d34">Et elektrisk trinn kan</text><text x="577" y="191" font-family="system-ui,sans-serif" font-size="17" fill="#243d34">holdes igjen</text>
+<text x="27" y="302" font-family="system-ui,sans-serif" font-size="17" fill="#243d34">Dette gjelder momentan last i den aktuelle installasjonen.</text></svg>
