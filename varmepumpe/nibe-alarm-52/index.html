@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NIBE alarm 52 på F750, F370 og F1255 | VarmeGuiden</title>
+  <meta name="description" content="Hva betyr temperaturbegrenseralarmen? Finn hendelsen i loggen, sjekk hva som fortsatt virker, og få riktig hjelp.">
+  <link rel="canonical" href="https://varmeguiden.com/varmepumpe/nibe-alarm-52/">
+  <meta property="og:title" content="NIBE alarm 52 på F750, F370 og F1255">
+  <meta property="og:description" content="Hva betyr temperaturbegrenseralarmen? Finn hendelsen i loggen, sjekk hva som fortsatt virker, og få riktig hjelp.">
+  <meta property="og:url" content="https://varmeguiden.com/varmepumpe/nibe-alarm-52/">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="nb_NO">
+  <meta property="og:image" content="https://varmeguiden.com/img/nibe-alarm-52-foto-1.webp">
+  <meta property="article:published_time" content="2026-12-16">
+  <meta property="article:modified_time" content="2026-12-16">
+  <meta property="article:author" content="VarmeGuiden">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/main.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@400;500;600&display=swap">
+  <link rel="preload" as="image" href="/img/nibe-alarm-52-foto-1.webp">
+
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "Article", "headline": "NIBE alarm 52 på F750, F370 og F1255", "description": "Hva betyr temperaturbegrenseralarmen? Finn hendelsen i loggen, sjekk hva som fortsatt virker, og få riktig hjelp.", "image": ["https://varmeguiden.com/img/nibe-alarm-52-foto-1.webp", "https://varmeguiden.com/img/nibe-alarm-52-foto-2.webp"], "author": {"@type": "Organization", "name": "VarmeGuiden", "url": "https://varmeguiden.com/om/"}, "publisher": {"@type": "Organization", "name": "VarmeGuiden"}, "datePublished": "2026-12-16", "dateModified": "2026-12-16", "mainEntityOfPage": "https://varmeguiden.com/varmepumpe/nibe-alarm-52/", "inLanguage": "nb-NO"}
+  </script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Forside", "item": "https://varmeguiden.com/"}, {"@type": "ListItem", "position": 2, "name": "Varmepumper", "item": "https://varmeguiden.com/varmepumpe/"}, {"@type": "ListItem", "position": 3, "name": "NIBE alarm 52 på F750, F370 og F1255", "item": "https://varmeguiden.com/varmepumpe/nibe-alarm-52/"}]}
+  </script>
+
+<style>.artikkel-hoved{min-width:0}.review-figure{margin:1.7rem 0}.review-figure img{width:100%;height:auto;border-radius:8px;display:block}.review-figure figcaption{color:#415647;font:.9rem/1.55 var(--font-ui);margin-top:.55rem}.review-table{overflow:auto;margin:1rem 0 1.5rem}.review-table table{width:100%;border-collapse:collapse}.review-table th,.review-table td{min-width:8rem;text-align:left;vertical-align:top;padding:.65rem;border-bottom:1px solid #d8e3d9}.review-table thead{background:#e9f2eb}.review-table caption{text-align:left;font-weight:700;margin-bottom:.5rem}</style>
+<style>.review-table:focus-visible{outline:2px solid #24643e;outline-offset:3px}.review-figure figcaption{max-width:75ch}</style><style>.artikkel-tekst,.artikkel-sidebar,.artikkel-header,.brødsmule{overflow-wrap:anywhere;min-width:0}.vgcalc{background:#edf5ee;border:1px solid #bbd4c3;border-radius:12px;padding:1.15rem;margin:2rem 0;font:500 16px/1.5 var(--font-ui)}.vgcalc h3{margin:0 0 1rem}.vgfields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:12px}.vgfields input{display:block;width:100%;min-width:0;padding:10px 12px;border:1px solid #66917c;border-radius:6px;color:#153a2c;background:white;font:inherit;box-sizing:border-box}.vgfields input:invalid{border-color:#97341e}.vgcalc [role=status]{background:#114a36;color:white;border-radius:8px;padding:1rem;margin:1rem 0;font-weight:600}.vgcalc small{display:block;font-size:.94rem}.review-figure img{object-fit:contain;max-height:none}.review-figure figcaption{font-size:.92rem}.artikkel-tekst h2{scroll-margin-top:90px}</style></head>
+<body>
+<a href="#artikkel-innhold" class="skip-link">Hopp til innhold</a>
+<div class="topbar">
+  <div class="topbar-strom">
+    <span aria-hidden="true">⚡</span>
+    <span>Strømpris nå (NO1): <strong class="strom-pris" aria-live="polite">laster...</strong></span>
+    <span aria-hidden="true" style="color:rgba(255,255,255,0.15)">|</span>
+    <span>Riktig størrelse = jevn drift og lavest forbruk</span>
+  </div>
+  <nav class="topbar-nav" aria-label="Sekundær navigasjon">
+    <a href="/om/">Om oss</a>
+    <a href="/kontakt/">Kontakt</a>
+  </nav>
+</div>
+<header class="site-header">
+  <div class="header-inner">
+    <a href="/" class="logo" aria-label="VarmeGuiden — tilbake til forsiden">
+      <div class="logo-ikon" aria-hidden="true">🔥</div>
+      <div class="logo-navn">Varme<em>Guiden</em></div>
+    </a>
+    <nav class="hoved-nav" aria-label="Hovednavigasjon">
+      <a href="/varmepumpe/" class="aktiv">Varmepumper</a>
+      <a href="/hyttevarme/">Hyttevarme</a>
+      <a href="/gulvvarme/">Gulvvarme</a>
+      <a href="/vedfyring/">Vedfyring</a>
+      <a href="/enova/">ENOVA støtte</a>
+      <a href="/stromsparing/">Energisparing</a>
+      <a href="/om/" class="nav-cta">Om oss</a>
+    </nav>
+    <button class="hamburger" aria-label="Åpne navigasjonsmeny" aria-expanded="false">☰</button>
+  </div>
+</header>
+<div class="mobil-meny-overlay" aria-hidden="true"></div>
+<nav class="mobil-meny" id="mobil-meny" aria-label="Mobilnavigasjon">
+  <div class="mobil-meny-topp">
+    <div class="mobil-meny-logo">Varme<em>Guiden</em></div>
+    <button class="mobil-meny-lukk" aria-label="Lukk navigasjonsmeny">✕</button>
+  </div>
+  <div class="mobil-meny-del">🔥 Varmepumper</div>
+  <a href="/varmepumpe/">Alle varmepumpe-guider</a>
+  <a href="/varmepumpe/beste-varmepumpe/">Beste varmepumpe</a>
+  <a href="/varmepumpe/varmepumpe-pris/">Pris og tilbud</a>
+  <a href="/varmepumpe/varmepumpe-kalkulator/">Sparekalkulator</a>
+  <a href="/varmepumpe/lonner-det-seg-med-varmepumpe/">Lønner det seg?</a>
+  <a href="/varmepumpe/varmepumpe-storrelse/">Riktig størrelse</a>
+  <a href="/varmepumpe/varmepumpe-stromforbruk/">Strømforbruk</a>
+  <a href="/varmepumpe/varmepumpe-lukt/">Vond lukt fra varmepumpen</a>
+  <a href="/varmepumpe/varmepumpe-feilsoking/">Feilsøking</a>
+  <a href="/varmepumpe/varmepumpe-borettslag/">Varmepumpe i borettslag</a>
+  <div class="mobil-meny-del">🏠 Hytte & gulvvarme</div>
+  <a href="/hyttevarme/">Alle hyttevarme-guider</a>
+  <a href="/hyttevarme/varmepumpe-pa-hytte/">Varmepumpe på hytte</a>
+  <a href="/hyttevarme/spare-strom-hytte/">Spare strøm på hytta</a>
+  <a href="/hyttevarme/beste-oppvarming-hytte/">Beste oppvarming for hytta</a>
+  <a href="/gulvvarme/">Alle gulvvarme-guider</a>
+  <a href="/gulvvarme/elektrisk-gulvvarme/">Elektrisk gulvvarme</a>
+  <a href="/gulvvarme/gulvvarme-bad/">Gulvvarme på bad</a>
+  <div class="mobil-meny-del">💡 Energi & støtte</div>
+  <a href="/enova/">ENOVA-støtte — oversikt</a>
+  <a href="/enova/enova-varmepumpe/">ENOVA-støtte til varmepumpe</a>
+  <a href="/stromsparing/">Alle sparetips</a>
+  <a href="/stromsparing/stromforbruk-hus/">Strømforbruk i hus</a>
+  <a href="/stromsparing/spotpris-strom/">Spotpris og timepris</a>
+  <a href="/stromsparing/effekttariff-nettleie/">Effekttariff og nettleie</a>
+  <div class="mobil-meny-del">🪵 Vedfyring</div>
+  <a href="/vedfyring/">Alle vedfyring-guider</a>
+  <a href="/vedfyring/ved-priser/">Hva koster ved?</a>
+  <a href="/vedfyring/hvor-mye-ved-trenger-jeg/">Hvor mye ved trenger du?</a>
+  <a href="/vedfyring/fyre-riktig-vedovn/">Fyre riktig i vedovnen</a>
+  <a href="/vedfyring/gammel-vedovn-regler/">Regler for gamle vedovner</a>
+  <a href="/vedfyring/torr-ved-fuktighet/">Tørr ved og fuktighet</a>
+  <div class="mobil-meny-del">Om oss</div>
+  <a href="/om/">Om VarmeGuiden</a>
+  <a href="/kontakt/">Kontakt</a>
+</nav>
+
+
+
+
+<nav class="brødsmule" aria-label="Brødsmulesti"><a href="/">Forside</a><span aria-hidden="true">›</span><a href="/varmepumpe/">Varmepumper</a><span aria-hidden="true">›</span><span aria-current="page">NIBE alarm 52 på F750, F370 og F1255</span></nav>
+<div class="artikkel-wrapper">
+<main class="artikkel-hoved" id="artikkel-innhold">
+<div class="artikkel-header"><div class="artikkel-kategori"><a href="/varmepumpe/">Varmepumper</a></div>
+<h1 class="artikkel-h1">NIBE alarm 52 på F750, F370 og F1255</h1>
+<p class="artikkel-ingress">Hva betyr temperaturbegrenseralarmen? Finn hendelsen i loggen, sjekk hva som fortsatt virker, og få riktig hjelp.</p>
+<div class="artikkel-meta"><a href="/om/">VarmeGuiden-redaksjonen</a> · <time datetime="2026-12-16">16. desember 2026</time></div></div>
+<figure class="review-figure"><img src="/img/nibe-alarm-52-foto-1.webp" alt="Avtrekksvarmepumpe med kanaler i vaskerom" width="758" height="502" class="hero-bilde" loading="eager" fetchpriority="high"><figcaption>Avtrekksvarmepumpe med kanaler i vaskerom. KI-generert illustrasjon, ikke et produktfoto.</figcaption></figure>
+<nav class="toc" aria-label="Innholdsfortegnelse"><div class="toc-tittel">Innhold</div><ol><li><a href="#del-1">Hva betyr alarm 52 på en NIBE i F-serien?</a></li><li><a href="#del-2">Er tallet 52 en temperatur eller en alarm?</a></li><li><a href="#del-3">Slik finner du tidspunktet i alarmloggen</a></li><li><a href="#del-4">Hvorfor kan kompressoren gå selv om elkolben er sperret?</a></li><li><a href="#del-5">Hva er spesielt med F750 og F370?</a></li><li><a href="#del-6">Og hva med F1255 med energibrønn?</a></li><li><a href="#del-7">Hvilke opplysninger bør jeg lese av?</a></li><li><a href="#del-8">Kan jeg tilbakestille alarmen selv?</a></li><li><a href="#del-9">Kald dusj, men varme gulv</a></li><li><a href="#del-10">Et eksempel på en god telefonbeskjed</a></li><li><a href="#del-11">Etter at alarmen er utbedret</a></li><li><a href="#del-12">Når du får flere koder i samme uke</a></li></ol></nav>
+<div class="artikkel-tekst">
+<h2 id="del-1">Hva betyr alarm 52 på en NIBE i F-serien?</h2>
+<p>Når du får alarm 52 med teksten om temperaturbegrenser på en NIBE F750, F370 eller F1255, har temperaturvernet løst ut. NIBE oppgir at elkolben blir sperret ved denne alarmen. Du kan derfor oppleve at huset fremdeles er lunt mens varmtvannet tar uvanlig lang tid, eller at romtemperaturen faller når det blir kaldere ute.</p>
+<p>Ta et bilde av hele meldingen og noter klokkeslettet. Se om det er en aktiv alarm eller en gammel hendelse i loggen. Ved en aktiv alarm bør du kontakte et firma som kjenner NIBE og få avklart videre drift. Ikke åpne fronten for å lete etter en knapp, og ikke prøv å tvinge fram elektrisk tilleggsvarme. Et vern som har slått ut må følges opp med en vurdering av årsaken.</p>
+<p>Dersom du ser vann ved elektriske deler, kjenner brent lukt eller hører kraftig unormal lyd, hold avstand og få hjelp med en gang. Ved brann eller røykutvikling må du komme deg i sikkerhet og ringe 110. Det er ingen grunn til å bli stående ved skjermen for å lese av flere verdier under slike forhold.</p>
+<h2 id="del-2">Er tallet 52 en temperatur eller en alarm?</h2>
+<p>På skjermen til en varmepumpe kan tallet 52 være ganske hverdagslig. Det kan stå 52 grader ved en varmtvannsføler, 52 prosent ved en pumpehastighet eller 52 i parentes etter en alarmtekst. Begynn med å lese hele linja. Ta med overskriften, enheten og det som står til høyre for tallet på bildet.</p>
+<p>I en engelskspråklig meny kan meldingen inneholde «Temperature limiter alarm». På svensk kan du møte «Temperaturbegränsarlarm». Det er den kombinasjonen av melding og nummer vi tar for oss her. Står det i stedet 52 °C ved en føler, trenger du å vite hvilken temperatur som blir målt før du kan si om det er unormalt.</p>
+<p>Sjekk produktnavnet i informasjonsmenyen eller på tilgjengelig merking. F1255 og S1255 ser ganske like ut i en hastig skrevet melding, men betjening og nummerering kan være forskjellige. Hvis du har flere NIBE-enheter i samme bygg, noter hvilken skjerm meldingen kom fra. En melding i et overvåkingssystem kan også vise et eget nummer for hendelsen.</p>
+<p>Et bilde med rødt lys alene er derfor lite egnet når du ringer installatøren. Ta ett bilde av hele fronten og ett der teksten er tydelig. Hvis du ser flere meldinger rett etter hverandre, behold dem i riktig rekkefølge. Det som skjedde først, kan ha størst verdi for den som skal finne feilen.</p>
+<h2 id="del-3">Slik finner du tidspunktet i alarmloggen</h2>
+<p>På mange F-modeller med dreiehjul og OK-knapp finner du alarmloggen under informasjon, meny 3.4. Bruk hjulet til å markere informasjon og åpne valget med OK. Se etter alarmlogg i listen. Programvare og språk kan gi litt forskjellige navn. Hold deg i den vanlige visningen for driftsinformasjon.</p>
+<p>Velg hendelsen med riktig dato. I loggen kan du ofte åpne en side hvor flere driftsopplysninger er lagret fra det tidspunktet feilen oppsto. Bla gjennom sidene og fotografer dem. Det er spesielt nyttig dersom pumpa har stått lenge siden alarmen kom. Vannet kan ha kjølt seg ned i mellomtida, slik at dagens verdi gir et helt annet bilde.</p>
+<p>Sammenlign klokka på skjermen med telefonen. Etter et avbrudd eller en overgang mellom sommer- og vintertid kan det være et avvik. Hvis pumpa viser 06.10 når telefonen viser 07.10, gjør en liten merknad om det. Da er det lettere å se om alarmen kom før eller etter at familien dusjet.</p>
+<p>Gå tilbake til vanlig startvisning og se om meldingen fortsatt er aktiv. En hendelse fra et servicebesøk for tre år siden kan fremdeles stå i loggen. Har du ingen aktiv alarm og alt virker normalt, er en gammel linje i historikken i seg selv ingen grunn til å tilbakestille noe. Ved gjentatte nyere hendelser er det verdt å få historikken vurdert.</p>
+<figure class="review-figure"><img src="/img/nibe-alarm-52-diagram-1.svg" alt="Finn hendelsen på F-serien. Informasjon – Meny 3. Alarmlogg – Vanligvis 3.4. Hendelse – Ta bilde. Kontroller både dato og aktiv melding" width="720" height="360" loading="lazy" decoding="async"><figcaption>Finn hendelsen på F-serien. Kontroller både dato og aktiv melding
+.</figcaption></figure>
+<h2 id="del-4">Hvorfor kan kompressoren gå selv om elkolben er sperret?</h2>
+<p>I anlegget finnes mer enn én måte å tilføre varme på. Kompressoren flytter energi fra varmekilden til vannet. En elektrisk kolbe kan bidra når varmepumpa ikke dekker hele oppgaven, eller når styringen trenger hjelp til en bestemt temperatur. Temperaturbegrenseren som omtales i alarmen, er knyttet til sikkerheten på den elektriske oppvarmingen.</p>
+<p>Det er derfor mulig at du oppdager feilen en mild dag uten at huset føles kaldt. Kompressoren kan i noen situasjoner fortsatt dekke mye av behovet. Under andre forhold kan det være flere samtidige alarmer eller driftsbegrensninger. Les hva akkurat ditt anlegg oppgir og få avklart hva som er forsvarlig med servicefirmaet.</p>
+<p>Et eksempel viser hvorfor det kan haste mer enn temperaturen i stua tilsier. Huset trenger 3 kW midt på dagen og får dette dekket av kompressoren. Utover kvelden synker temperaturen, og behovet øker til 5 kW. Hvis kompressoren i dette eksempelet fortsatt bare gir 3 kW, mangler du 2 kW. På seks timer blir det et underskudd på 12 kWh varme.</p>
+<p>Et tungt betonggulv kan bruke tid på å bli kjølig. Har du målt 22 grader ved middag og 21,5 ved leggetid, er det ikke sikkert at du merker hvor stor forskjell det er på tilført varme og varmetap ennå. Følg særlig med i rom med utsatte vannrør og sørg for alternativ oppvarming der det er nødvendig.</p>
+<figure class="review-figure"><img src="/img/nibe-alarm-52-diagram-2.svg" alt="Eksempel når elkolben er sperret. Behov 5 kW. Kompressor 3 kW. Mangler 2 kW. " width="720" height="360" loading="lazy" decoding="async"><figcaption>Eksempel når elkolben er sperret (kW
+).</figcaption></figure>
+<h2 id="del-5">Hva er spesielt med F750 og F370?</h2>
+<p>F750 og F370 henter energi fra luft som trekkes ut av boligen. På disse modellene er det nyttig å opplyse om ventilasjonen ser ut til å være i normal drift, om det er en separat filtermelding og om det nylig er gjort noe med ventilene. Det gir installatøren et bedre bilde av hvor mye varme kompressoren kan bidra med.</p>
+<p>En filterpåminnelse har en annen betydning enn et utløst temperaturvern. Hvis du har skiftet eller rengjort et filter og fremdeles ser alarm 52, er det ingen grunn til å gjenta filterjobben for å få bort tallet. Opplys heller om når filteret ble fulgt opp, og hvilke meldinger som var der før og etter.</p>
+<p>Har dere nylig hatt arbeid på badet, noter om vannet ble tappet ut av deler av varmeanlegget og når det ble satt i drift igjen. Det samme gjelder hvis et firma har byttet en sirkulasjonspumpe eller gjort endringer i fordelerskapet. NIBEs alarmoversikt trekker blant annet fram luft i systemet og vannstrøm på varmesiden som forhold en fagperson bør undersøke.</p>
+<p>Ikke endre ventilasjonsinnstillinger i håp om å kvittere bort denne alarmen. En avtrekksvarmepumpe inngår i luftskiftet i boligen. Hvis den må være ute av drift, spør hvordan ventilasjonen skal ivaretas mens du venter. Dette er særlig relevant på bad, vaskerom og i boliger med mange beboere.</p>
+<figure class="review-figure"><img src="/img/nibe-alarm-52-foto-2.webp" alt="Panel med rødt varsellys" width="758" height="502" loading="lazy" decoding="async"><figcaption>Panel med rødt varsellys. KI-generert illustrasjon, ikke et produktfoto.</figcaption></figure>
+<h2 id="del-6">Og hva med F1255 med energibrønn?</h2>
+<p>På F1255 får du varmen fra en væskekrets i grunnen. Det gjør det lett å begynne å lete etter problemer i brønnen så snart det står en alarm på skjermen. Ved alarm 52 med tekst om temperaturbegrenser er det naturlig å begynne med opplysningene om tilleggsvarme og den varme siden av anlegget. En brønnundersøkelse er ingen opplagt første bestilling ut fra dette nummeret alene.</p>
+<p>Har du en egen logg over temperaturene fra brønnen, kan du gjerne sende den med hvis det er andre meldinger samtidig. Skriv tydelig hvilke verdier som gjelder kuldebæreren og hvilke som gjelder vannet på vei til radiatorer eller gulv. Det er fort gjort å blande to par med inn- og utgående temperaturer.</p>
+<p>Hvis anlegget nylig har fått en ny varmekrets i et tilbygg, er det nyttig å fortelle hvilke rom som ble koblet til. Har dere byttet fra gamle radiatorer til gulvvarme, er det også viktig. Endringer i vannmengde og regulering kan være relevante selv om den samme varmepumpa virket fint i mange år før ombyggingen.</p>
+<p>F1255 kan vise kompressorfrekvens og flere andre tekniske verdier. Ta gjerne et bilde av siden hvis den allerede er tilgjengelig. Du trenger ikke prøve ulike grenser for kompressoren eller skru av eltilskudd i menyene. Slike endringer kan gjøre det vanskeligere å finne igjen forholdene som var til stede da alarmen kom.</p>
+<h2 id="del-7">Hvilke opplysninger bør jeg lese av?</h2>
+<p>Begynn med driftsprioritet hvis den vises. Står det varme, varmtvann eller noe annet? Noter også om kompressoren er i gang, og hva skjermen forteller om tilleggsvarme. En verdi som viser null kilowatt akkurat nå, forteller bare at det ikke brukes effekt der og da. Sammenhold den med alarmteksten.</p>
+<p>Se etter turtemperatur og returtemperatur på varmesiden. Tur er normalt vannet på vei ut fra varmekilden, retur kommer tilbake etter at varme er avgitt. Les navn og eventuelle følervalg sammen med temperaturen. Har du to varmekretser med forskjellige temperaturer, må du unngå å trekke den ene kretsens retur fra den andres tur.</p>
+<p>Et par verdier fra en tid da alt sto stille kan være nesten like. Det er ikke tilstrekkelig for å si at sirkulasjonen fungerer. Tilsvarende kan et stort sprik ha flere årsaker. En fagperson vil vite hva som var i drift og om tallene gjelder samme øyeblikk. Derfor er et bilde av hele informasjonssiden mer nyttig enn to tall skrevet på en lapp.</p>
+<p>Hvis du har et synlig manometer, les av hvor viseren står og ta bilde av skalaen. Ikke etterfyll vann på grunnlag av en generell verdi fra nettet. Riktig trykk avhenger blant annet av høydeforskjeller og hvordan systemet er bygget. Opplys om trykket pleier å være annerledes og om du har sett fukt eller drypp.</p>
+<figure class="review-figure"><img src="/img/nibe-alarm-52-diagram-3.svg" alt="Tre opplysninger til service. Tid – Når skjedde det?. Varme – Tur og retur. Drift – Hva gikk da?. Les av uten å endre innstillingene" width="720" height="360" loading="lazy" decoding="async"><figcaption>Tre opplysninger til service. Les av uten å endre innstillingene
+.</figcaption></figure>
+<h2 id="del-8">Kan jeg tilbakestille alarmen selv?</h2>
+<p>Det er forskjell på å kvittere for en tekst i menyen og å få en fysisk temperaturbegrenser tilbake i normal stilling. NIBEs alarmtabell oppgir manuell tilbakestilling for den aktuelle hendelsen. Det er ingen garanti for at et valg på skjermen gjør at elkolben igjen kan brukes. Bekreft først med installatør hva som gjelder for nøyaktig modell og årsmodell.</p>
+<p>Forslag på nettet om en knapp bak fronten gjelder forskjellige varianter. Det kan være spenningsførende deler bak deksler og det kan være varmt. La fagpersonen vurdere hvorfor vernet løste ut og ta seg av inngrep som krever tilgang til innsiden. Ikke koble ut sikkerhetsfunksjoner, og ikke bruk gjentatte strømbrudd som en måte å komme forbi alarmen på.</p>
+<p>Det gjelder også om en meny tilbyr hjelpedrift. Under enkelte feil kan et anlegg bruke elektrisk varme som reserve. Ved akkurat denne alarmen er den elektriske varmekilden en del av det som må avklares. Ring og spør hva som faktisk er tilgjengelig før du planlegger å holde boligen varm med en slik funksjon hele helga.</p>
+<p>Har en tekniker allerede vært på stedet og alarmen kommer igjen kort tid etterpå, oppgi hvor lang tid det tok og hva som var i drift. Det er vesentlig informasjon. Be om at de sammenligner den nye loggen med hendelsen de undersøkte sist. Unngå å slette noe før de har sett opplysningene.</p>
+<h2 id="del-9">Kald dusj, men varme gulv</h2>
+<p>Det første tegnet kan være at varmtvannet tar slutt tidligere enn vanlig. Spør om problemet gjelder alle tappestedene eller bare dusjen. Hvis vannet ved kjøkkenbenken blir normalt varmt mens dusjen forblir lunken, kan blandebatteriet også være en del av forklaringen. Den aktive alarmen skal likevel følges opp for seg.</p>
+<p>Se om det nylig var mange dusjer etter hverandre eller et badekar ble fylt. Uten normal hjelp fra tilleggsvarme kan det ta lengre tid å få opp temperaturen igjen. Det er ingen grunn til å tappe hele tanken tom for å teste. Ta heller vare på de viste verdiene før og etter vanlig bruk dersom servicefirmaet ønsker det.</p>
+<p>Er du usikker på om berederen klarer normal temperatur eller en planlagt temperaturheving, be om råd fra den som følger opp anlegget. Ikke skru opp temperaturgrenser for å få dusjen raskere tilbake. Ved langvarig feil må du også avklare hvordan varmtvannsanlegget skal tas i normal bruk etter reparasjonen.</p>
+<h2 id="del-10">Et eksempel på en god telefonbeskjed</h2>
+<p>«Vi har en NIBE F750. Klokka 07.20 i dag fikk vi rød alarm med nummer 52 og tekst om temperaturbegrenser. Den står fortsatt som aktiv. Vi har bilder fra meny 3.4. Stua holder 20 grader, men varmtvannet ble raskt kaldt i morges. Det ble gjort arbeid på gulvvarmen på fredag. Vi har ikke åpnet maskinen. Kan dere vurdere videre drift og når dere kan komme?»</p>
+<p>Har du F1255 og er bortreist, si hvem som kan slippe inn montøren og om du har en uavhengig temperaturmåling i huset. Hvis det er små barn eller andre som er avhengige av oppvarming, opplys om det. Fortell også om annen varme er tilgjengelig. Disse detaljene gjør det mulig å prioritere henvendelsen etter den reelle situasjonen.</p>
+<p>Når du får svar, skriv ned hvem du har snakket med og hvilken drift de har anbefalt fram til besøket. Avtal hva du skal gjøre hvis temperaturen faller videre eller det kommer nye meldinger. Få et telefonnummer du kan bruke utenom åpningstid hvis det er utsikt til streng kulde.</p>
+<p>Det kan være nyttig å måle på nytt i samme rom en time etter at du har ringt. Fortell om temperaturen holder seg eller synker raskt, og om noen har satt på ekstra varme i mellomtida. Ved en kuldeperiode kan et nytt bilde av termometeret og et klokkeslett gi vakta bedre grunnlag for å vurdere responsen enn et anslag på hvor mange timer huset vanligvis holder på varmen. Ikke vent på en ny måling dersom forholdene allerede er akutte.</p>
+<h2 id="del-11">Etter at alarmen er utbedret</h2>
+<p>Be om at rapporten sier hva som ble funnet, hva som ble rettet og hva som er kontrollert etterpå. Hvis det ble funnet luft i en krets, spør om det kan henge sammen med nylig arbeid og om det trengs en ny kontroll. Hvis en komponent ble skiftet, ta vare på delenummer og dato.</p>
+<p>Den første kvelden er det nok å følge med på vanlig romtemperatur, varmtvann og eventuelle meldinger. Ikke forvent at et kaldt betonggulv blir varmt med det samme. Se heller om temperaturen utvikler seg i riktig retning. Spør montøren når du kan forvente at huset er tilbake i normal drift.</p>
+<p>Neste dag kan du ta et nytt bilde av driftssiden ved omtrent samme tid som den opprinnelige hendelsen. Hvis alarmen står i historikken med gammel dato, men ikke er aktiv, er det normalt at du fortsatt kan lese den. Det er en fordel å ha den liggende der. Den gir deg et godt sammenligningsgrunnlag hvis du noen gang trenger hjelp med den samme feilen igjen.</p>
+<h2 id="del-12">Når du får flere koder i samme uke</h2>
+<p>Hender det at både 51 og 52 står i loggen, les hver melding for seg. Tallene står ved siden av hverandre i nummerserien, men det er ingen grunn til å tolke dem som to trinn i samme alarm. Den ene kan være fra i høst og den andre fra i dag. Sorter hendelsene etter tid og skriv hva du husker fra hver av dem.</p>
+<p>Fikk du den første meldingen rett etter at noen skrudde av strømmen i forbindelse med arbeid i huset, ta med det. Hvis den andre dukket opp etter at alt hadde gått normalt i flere døgn, er det også viktig. Servicefirmaet trenger å vite om anlegget faktisk produserte varme mellom de to tidspunktene. Start gjerne med en enkel tidslinje på et ark.</p>
+<p>Et skjermbilde fra appen kan vise når du fikk et varsel, mens loggen i selve varmepumpa viser når det skjedde. Ved dårlig internett kan det være forskjell på de to tidene. Det er derfor lurt å merke bildene med hvor de kommer fra. Hvis du har fått den samme meldingen på både e-post og mobil, kontroller om det er samme hendelse før du regner det som to utkoblinger.</p>
+<p>Ta til slutt med om det er gjort endringer i styringen siden forrige vinter. Et nytt oppsett for strømpris, tidsstyring eller eksternt utstyr kan ha endret når anlegget arbeider. Det er en opplysning om driften og ingen sikker forklaring på hvorfor vernet reagerte.</p>
+<h2 id="kilder">Kilder</h2><ul><li><a href="https://www.nibe.eu/download/18.2a48863516fafef281a75ab/1580292263715/Tableau%20des%20codes%20de%20panne.pdf">NIBE · Alarmtabell, kode 52</a></li><li><a href="https://www.nibe.eu/nl-nl/kennisbank/video/nibe-instructievideo-s/nibe-storing-52-f-serie-167-s-serie-oplossen">NIBE · F-serien og alarm 52</a></li></ul>
+<h2 id="les-videre">Les videre</h2><ul><li><a href="/varmepumpe/nibe-f470-f750-alarm-51/">NIBE alarm 51 på F470 og F750 – hva betyr lavtrykksalarmen?</a></li><li><a href="/varmepumpe/nibe-effektvakt-aktiv-182/">NIBE viser «Effektvakt aktiv» – hva betyr melding 182?</a></li><li><a href="/varmepumpe/nibe-f1245-vs-f1255/">NIBE F1245 eller F1255 – fast effekt eller inverter?</a></li><li><a href="/varmepumpe/nibe-myuplink-offline-premium/">NIBE myUplink – innlogging, offline og Premium</a></li></ul>
+</div></main>
+<aside class="artikkel-sidebar" aria-label="Relaterte guider"><div class="widget"><div class="widget-header">Relaterte guider</div><div class="widget-innhold"><ul><li><a href="/varmepumpe/nibe-f470-f750-alarm-51/">NIBE alarm 51 på F470 og F750 – hva betyr lavtrykksalarmen?</a></li><li><a href="/varmepumpe/nibe-effektvakt-aktiv-182/">NIBE viser «Effektvakt aktiv» – hva betyr melding 182?</a></li><li><a href="/varmepumpe/nibe-f1245-vs-f1255/">NIBE F1245 eller F1255 – fast effekt eller inverter?</a></li><li><a href="/varmepumpe/nibe-myuplink-offline-premium/">NIBE myUplink – innlogging, offline og Premium</a></li></ul></div></div></aside>
+</div>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo-navn">Varme<em>Guiden</em></div>
+        <p class="footer-beskrivelse">Uavhengig norsk guide til varmepumper, hyttevarme og energieffektiv oppvarming.</p>
+        <p class="footer-oppdatert">Redaktør: VarmeGuiden-redaksjonen · Sist oppdatert: september 2026</p>
+      </div>
+      <div class="footer-kolonne">
+        <h4>Guider</h4>
+        <a href="/varmepumpe/">Varmepumper — komplett guide</a>
+        <a href="/varmepumpe/luft-til-luft/">Luft til luft</a>
+        <a href="/varmepumpe/luft-til-vann/">Luft til vann</a>
+        <a href="/varmepumpe/bergvarme/">Bergvarme</a>
+        <a href="/varmepumpe/varmepumpe-pris/">Varmepumpe pris</a>
+        <a href="/varmepumpe/beste-varmepumpe/">Beste varmepumpe</a>
+        <a href="/gulvvarme/">Gulvvarme</a>
+        <a href="/hyttevarme/">Hyttevarme</a>
+        <a href="/enova/">ENOVA støtte</a>
+        <a href="/stromsparing/">Strømsparing</a>
+      </div>
+      <div class="footer-kolonne">
+        <h4>Ressurser</h4>
+        <a href="https://www.hvakosterstrommen.no" target="_blank" rel="noopener noreferrer">Strømdata fra Hva koster strømmen</a>
+      </div>
+      <div class="footer-kolonne">
+        <h4>Om nettstedet</h4>
+        <a href="/om/">Om VarmeGuiden</a>
+        <a href="/kontakt/">Kontakt</a>
+        <a href="/om/">Annonsepolicy</a>
+        <a href="/personvern/">Personvern</a>
+      </div>
+    </div>
+    <div class="footer-bunn">
+      <p class="footer-kopi">© 2026 VarmeGuiden.com — Uavhengig informasjonsside om oppvarming i Norge</p>
+      <p class="footer-ansvarsfraskrivelse">Noen lenker kan være tilknyttede lenker. Les vår <a href="/om/">annonsepolicy</a>.</p>
+    </div>
+  </div>
+</footer>
+<script src="/js/analytics.js" defer></script>
+<script src="/js/main.js" defer></script>
+</body>
+</html>
